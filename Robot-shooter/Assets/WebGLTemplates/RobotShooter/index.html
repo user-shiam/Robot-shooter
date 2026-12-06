@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101c22">
+  <link rel="icon" href="data:,">
+  <title>Robot Shooter — Endless Levels</title>
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#101c22;color:#eef3ed;font-family:Arial,sans-serif}
+    #game{position:relative;width:100%;height:100%;height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+    #loading{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at top,#234047,#101c22 70%);z-index:2}
+    .card{width:min(580px,88vw);text-align:center;padding:24px 32px}.eyebrow{letter-spacing:.22em;font-size:12px;color:#6ee0e5}
+    .hero{display:block;width:150px;height:150px;object-fit:contain;margin:12px auto 0;filter:drop-shadow(0 10px 24px #6ee0e528)}
+    h1{font-size:clamp(34px,6vw,60px);letter-spacing:.03em;margin:20px 0;color:#ffb347}p{line-height:1.6;color:#c1d0cf}
+    button{background:#ffb347;border:1px solid #ffd08b;border-radius:3px;padding:15px 26px;color:#101c22;font-weight:bold;cursor:pointer;font-size:16px;box-shadow:0 4px 0 #07141b;transition:background .12s,transform .12s}button:active{transform:translateY(2px);box-shadow:0 2px 0 #07141b}
+    button:hover{background:#ffd293}button:focus-visible{outline:3px solid white;outline-offset:3px}
+    progress{width:100%;height:10px;accent-color:#ffb347;margin:20px 0}#error{white-space:pre-wrap;color:#ffd2bb;font-size:14px}
+    #fullscreen{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(104px,env(safe-area-inset-top));padding:8px 12px;font-size:12px;background:#101c22e8;border-color:#6ee0e560;color:#d9f4f4;z-index:1;box-shadow:none}
+    @media(max-height:500px){.card{padding:10px 24px}.hero{width:80px;height:80px;margin:4px auto}h1{font-size:30px;margin:8px 0}.card p{margin:8px 0;font-size:13px}button{padding:11px 22px}progress{margin:12px 0}}
+  </style>
+</head>
+<body>
+<main id="game">
+  <canvas id="unity-canvas" tabindex="0" aria-label="Robot Shooter game. Move with A D or arrow keys, jump with Space, shoot with left click. Touch controls appear on phones."></canvas>
+  <button id="fullscreen" type="button" aria-label="Toggle fullscreen">FULLSCREEN</button>
+  <section id="loading" aria-live="polite">
+    <div class="card">
+      <div class="eyebrow">THE ENDLESS FRONTIER</div>
+      <img class="hero" src="TemplateData/robot.png" alt="The yellow robot hero">
+      <h1>ROBOT SHOOTER</h1>
+      <p>One robot. An endless frontier.<br>New levels. Tougher enemies. How far can you go?</p>
+      <button id="load" type="button">LOAD GAME</button>
+      <progress id="progress" max="1" value="0" hidden></progress>
+      <p id="status">Keyboard and mouse · Touch controls · Landscape</p>
+      <p id="error" role="alert"></p>
+    </div>
+  </section>
+</main>
+<script>
+const canvas=document.getElementById('unity-canvas'), status=document.getElementById('status'), progress=document.getElementById('progress');
+let instance;
+function fail(message){document.getElementById('loading').style.display='grid';document.getElementById('error').textContent=message;status.textContent='The game could not load. Refresh to try again.';}
+document.getElementById('load').onclick=()=>{
+  document.getElementById('load').hidden=true;progress.hidden=false;status.textContent='Loading the frontier…';
+  const script=document.createElement('script');
+  script.src='Build/{{{ LOADER_FILENAME }}}';
+  script.onerror=()=>fail('The game loader could not be downloaded. Check your connection.');
+  script.onload=()=>createUnityInstance(canvas,{
+    dataUrl:'Build/{{{ DATA_FILENAME }}}',
+    frameworkUrl:'Build/{{{ FRAMEWORK_FILENAME }}}',
+    codeUrl:'Build/{{{ CODE_FILENAME }}}',
+    streamingAssetsUrl:'StreamingAssets',
+    autoSyncPersistentDataPath:true,
+    companyName:{{{ JSON.stringify(COMPANY_NAME) }}},
+    productName:{{{ JSON.stringify(PRODUCT_NAME) }}},
+    productVersion:{{{ JSON.stringify(PRODUCT_VERSION) }}},
+    devicePixelRatio:Math.min(window.devicePixelRatio||1,2),
+    showBanner:(message,type)=>{if(type==='error')fail(message);}
+  },p=>{progress.value=p;status.textContent='Loading '+Math.round(p*100)+'%';}).then(game=>{
+    instance=game;document.getElementById('loading').style.display='none';canvas.focus();
+  }).catch(error=>fail(String(error)));
+  document.body.appendChild(script);
+};
+document.getElementById('fullscreen').onclick=()=>{
+  const el=document.getElementById('game');
+  if(document.fullscreenElement){document.exitFullscreen?.();return;}
+  if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});
+  else if(instance)instance.SetFullscreen(1);
+};
+canvas.addEventListener('keydown',e=>{if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();});
+canvas.addEventListener('contextmenu',e=>e.preventDefault());
+</script>
+</body>
+</html>

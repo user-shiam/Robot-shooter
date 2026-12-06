@@ -1,134 +1,34 @@
 # Robot Shooter
 
-A 2D action-platformer game built with Unity where you control a robot fighting through a hostile alien jungle to reach your stranded transporter. Battle deadly enemies, collect health pickups, and overcome obstacles in this intense survival shooter.
+[Play in your browser](https://user-shiam.github.io/Robot-shooter/)
 
-## Features
+## My first game — 2017
 
-- **Dynamic Player Controls**: WASD/Arrow keys for movement, space/touch for jumping, mouse click/touch for shooting
-- **Touch Support**: Full mobile support with touch-based controls for fire and jump actions
-- **Enemy AI**: Intelligent enemies that detect the player, charge when nearby, and patrol the environment
-- **Health System**: Health pickups scattered throughout levels, damage feedback with visual effects
-- **Platforming Mechanics**: Jump mechanics with ground detection, double-layer control system for desktop/mobile
-- **Animation System**: Smooth character animations for movement, jumping, and firing states
-- **Audio**: Sound effects for player damage, enemy encounters, and game events
-- **Level Design**: Multi-room jungle environment with doors and environmental hazards
+In 2017, during my bachelor's studies, I built Robot Shooter using **Unity 5**. It was the first game I ever developed.
 
-## Stack
+The original version was a single-level robot shooter. Its robot, environments, enemies and combat still form the foundation of this project.
 
-- **Language**: C# with ASP.NET (87.4%), C# (12.6%)
-- **Engine**: Unity 2D
-- **Runtime**: .NET Framework (Unity)
-- **Notable Components**:
-  - Rigidbody2D physics for character movement
-  - Animator system for sprite animations
-  - UI system (Sliders, Text, Images) for HUD and game state display
-  - Audio system for sound management
+Years later, I'm revisiting that first game and bringing it to the browser. This version adds endless generated levels, boss encounters, refined animations, and desktop and touch controls while reusing the original artwork and characters.
 
-## How It's Organized
+This repository preserves my first step into game development and shows how that 2017 project is evolving today.
 
-```
-Robot-shooter/
-├── Assets/
-│   ├── scripts/              # Core C# gameplay scripts
-│   │   ├── playercontoller.cs         # Player movement, jumping, firing
-│   │   ├── playerhealth.cs            # Health management, damage, death
-│   │   ├── enemyMovement.cs           # Enemy detection and charging AI
-│   │   ├── enemyDamage.cs             # Enemy attack and damage dealing
-│   │   ├── ememyhealth.cs             # Enemy health and destruction
-│   │   ├── projecttilecontroller.cs   # Bullet physics and behavior
-│   │   ├── camerafollow.cs            # Camera tracking player
-│   │   ├── door.cs                    # Level transitions
-│   │   ├── increasehealth.cs          # Health pickup logic
-│   │   ├── left_right.cs              # Directional movement utilities
-│   │   ├── upDown.cs                  # Vertical movement utilities
-│   │   ├── comoleteGame.cs            # Win condition logic
-│   │   ├── restart.cs                 # Game restart functionality
-│   │   ├── cleaner.cs                 # Object cleanup
-│   │   ├── distroy.cs                 # Destruction mechanics
-│   │   └── memuClose.cs               # Menu/UI controls
-│   ├── Sprites/               # Character and enemy sprite sheets
-│   ├── animation/             # Animation clips for characters
-│   ├── audio/                 # Sound effects and music
-│   ├── material/              # Physics and rendering materials
-│   ├── prefabs/               # Reusable game objects (enemies, bullets, pickups)
-│   ├── Fonts/                 # UI font assets
-│   └── main.unity             # Main gameplay scene
-├── ProjectSettings/           # Unity project configuration
-└── 2d-game.exe               # Compiled game executable
+## Playing
 
-```
+Move with A/D or the arrow keys, jump with Space, and shoot with the left mouse button. Press Escape to pause. On a phone, turn the screen to landscape and use the on-screen controls.
 
-**How It Fits Together**: The player controller handles input and movement, communicating with the animator for visual feedback. When firing, bullets are instantiated as projectiles that check for collisions with enemies. The enemy movement system detects player proximity via trigger colliders, then applies physics forces to charge at the player. Health systems track damage through public methods called by collision events. The camera follows the player while doors manage level transitions, and the game manager handles win/lose states.
+Each level covers four generated sections. Enemies get tougher as you progress, and a boss waits near the end of each level. Look for repair pickups, moving bridges and upper routes. Some enemies release smaller creatures when defeated in later levels.
 
-## How to Run It
+Your best distance and sound preference are saved in your browser. Retry starts a new route from Level 1.
 
-### Play the Compiled Game
-```bash
-# Navigate to the game directory
-cd Robot-shooter
-# Run the executable
-./2d-game.exe
-```
+## Build and run
 
-### Open in Unity (Development)
-1. Install Unity 2D (recommended version: 2017+)
-2. Clone this repository
-3. Open the project folder in Unity
-4. Open `Robot-shooter/Assets/main.unity` scene
-5. Press **Play** button in the editor
+The original game used Unity 5. The current version uses **Unity 6000.6.0f1** with Web Build Support.
 
-### Controls
+Open the inner Robot-shooter project, then open Assets/Endless/Endless.unity. Choose **Robot Shooter → Build WebGL Review** to build into Builds/WebGL. Double-click Open Game.cmd to run the game locally on Windows.
 
-**Desktop (Editor/Windows)**
-- **Move**: WASD or Arrow Keys
-- **Jump**: Spacebar
-- **Fire**: Left Mouse Click
+The published build is in the repository's docs folder. GitHub Pages serves it from the webgl branch.
 
-**Mobile (Android/iOS)**
-- **Fire**: Touch left half of screen
-- **Jump**: Touch right half of screen
-- **Movement**: Handled by HUD directional controls (if implemented)
+- [Build and hosting instructions](Robot-shooter/Docs/Release/WEBGL_RELEASE.md)
+- [Asset sources and licensing notes](Robot-shooter/Docs/Release/ASSET_PROVENANCE.md)
 
-## Game Mechanics
-
-### Player
-- Health-based damage system with visual feedback
-- Momentum-based movement with acceleration
-- Jump mechanic with ground detection
-- Fire rate limiter (0.5 second delay between shots)
-- Faces direction of movement and firing
-
-### Enemies
-- Patrol environment with random direction changes
-- Detect player within trigger radius
-- Charge attack after brief charge time (~1-2 seconds)
-- Health depletion on bullet contact
-- Death particle effects
-
-### Combat
-- Bullet instantiation with rotation based on facing direction
-- Collision-based damage application
-- Health pickups restore player health
-- Game over on player health reaching zero
-- Win condition when reaching the transporter
-
-## Recent Updates
-
-- Full touch input support for mobile platforms
-- Refactored player controller for dual desktop/mobile input systems
-- Enemy AI improvements with detection and charging mechanics
-- Enhanced animation system integration
-- Health slider UI for player feedback
-- Death/victory animation triggers
-
-## Try Asking
-
-- "How does the player fire and control bullet direction?"
-- "What's the structure of the enemy AI detection system?"
-- "How are health pickups implemented and triggered?"
-
----
-
-**Last Updated**: August 2023  
-**Author**: user-shiam  
-**License**: See repository for details
+Original project author: [user-shiam](https://github.com/user-shiam).

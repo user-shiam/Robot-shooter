@@ -1,0 +1,5 @@
+Robot Shooter
+Unity: 6000.6.0f1
+Build UTC: 2026-12-06T09:20:41Z
+Platform: WebGL 2
+Compression: gzip with decompression fallback

@@ -1,87 +1,61 @@
-﻿using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-
-public class enemyMovement : MonoBehaviour {
-
-	public float Espeed;
-	public GameObject EnemyG;
-	public float chrgeTime;
-
-	Animator Eanim;
-	bool camFlip= true;
-	bool facingRignt= false;
-	float flipTime=10f;
-	float nxtFlip=0f;
-
-	float startChargeTime;
-	bool charge;
-	Rigidbody2D enemyRB;
-	// Use this for initialization
-	void Start () {
-		Eanim = GetComponentInChildren<Animator> ();
-		enemyRB = GetComponent<Rigidbody2D> ();
-	}
-	
-	// Update is called once per frame
-	void Update () {
-		if (Time.time > nxtFlip) {
-			if (Random.Range (0, 10) > 5)
-				flipFace ();
-			nxtFlip = Time.time + flipTime;
-		}
-	}
-
-	void OnTriggerEnter2D(Collider2D other)
-	{
-		if (other.tag == "Player") {
-			if (facingRignt && other.transform.position.x < transform.position.x) {
-				flipFace ();
-			}else if(!facingRignt && other.transform.position.x > transform.position.x){
-				flipFace ();
-			}
-			camFlip = false;
-			charge = true;
-			startChargeTime = Time.time + chrgeTime;
-		}
-	}
-	void OnTriggerStay2D(Collider2D other)
-	{
-
-		if (other.tag == "Player") {
-			if(startChargeTime < Time.time){
-				if (!facingRignt)
-					enemyRB.AddForce (new Vector2 (-1, 0) * Espeed);
-				else
-					enemyRB.AddForce (new Vector2 (1, 0) * Espeed);
-				Eanim.SetBool ("ischarge",charge);
-			}
-		}
-
-	}
-	void OnTriggerExit2D(Collider2D other)
-	{
-
-		if (other.tag == "Player") {
-		
-			camFlip = true;
-			charge = false;
-			enemyRB.velocity = new Vector2 (0f,0f);
-			Eanim.SetBool ("ischarge", charge);
-		
-		}
-	}
-	void flipFace ()
-	{
-		if (!camFlip)
-			return;
-		float factinX = EnemyG.transform.localScale.x;
-		factinX *= -1f;
-		EnemyG.transform.localScale = new Vector3 (factinX,EnemyG.transform.localScale.y,EnemyG.transform.localScale.z);
-		facingRignt =! facingRignt;
-
-	
-	
-	}
-
+public class enemyMovement : MonoBehaviour
+{
+    public float Espeed;
+    public GameObject EnemyG;
+    public float chrgeTime;
+    Rigidbody2D body; Animator animator; Transform target;
+    float chargeAt, home, facing = -1;
+    bool returningHome;
+    Collider2D sensor;
+    void Awake()
+    {
+        body = GetComponent<Rigidbody2D>(); animator = GetComponentInChildren<Animator>();
+        if(body)body.interpolation=RigidbodyInterpolation2D.Interpolate;
+        foreach(var c in GetComponents<Collider2D>())if(c.isTrigger){sensor=c;break;}
+    }
+    void Start() { home = transform.position.x; }
+    public void ShiftOrigin(float amount)
+    {
+        home -= amount;
+        if(!body)return;
+        // The parent section has already shifted. Reset interpolation history
+        // too, so no frame interpolates across the entire origin offset.
+        var shifted=transform.position;var interpolation=body.interpolation;
+        body.interpolation=RigidbodyInterpolation2D.None;
+        body.position=shifted;transform.position=shifted;body.interpolation=interpolation;
+    }
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        var p = other.GetComponentInParent<playerhealth>();
+        if (p && !p.IsDead && (!sensor || sensor.bounds.Intersects(other.bounds)))
+        {
+            if(target!=p.transform){target = p.transform; chargeAt = Time.time + chrgeTime;}
+            // Contact damage uses the separate detection trigger. Solid body
+            // contacts must not turn combat into two motors pushing each other.
+            foreach(var solid in GetComponents<Collider2D>())
+                if(!solid.isTrigger && !other.isTrigger)Physics2D.IgnoreCollision(solid,other,true);
+        }
+    }
+    void OnTriggerExit2D(Collider2D other) { if (target && other.transform == target && (!sensor || !sensor.bounds.Intersects(other.bounds))) target = null; }
+    void FixedUpdate()
+    {
+        if (!body) return;
+        bool charging = target && !target.GetComponent<playerhealth>().IsDead && Time.time >= chargeAt;
+        float delta=charging ? target.position.x-body.position.x : 0;
+        // A contact range prevents overshooting the target and flipping the
+        // sprite every physics tick. Damage still applies within 1.3 units.
+        float direction = charging && Mathf.Abs(delta)>0.8f ? Mathf.Sign(delta) : 0;
+        if(Mathf.Abs(body.position.x-home)>9)returningHome=true;
+        if(returningHome && Mathf.Abs(body.position.x-home)<0.3f)returningHome=false;
+        if(returningHome)direction=Mathf.Sign(home-body.position.x);
+        var floor = Physics2D.Raycast(body.position + new Vector2(direction * 1.5f, 0.4f), Vector2.down, 5, 1 << 8);
+        if (!floor) direction = 0;
+        body.linearVelocity = new Vector2(direction * Mathf.Clamp(Espeed, 1, 4), body.linearVelocity.y);
+        if (animator) animator.SetBool("ischarge", charging || direction != 0);
+        if (direction != 0 && direction != facing && EnemyG)
+        {
+            var s = EnemyG.transform.localScale; s.x *= -1; EnemyG.transform.localScale = s; facing = direction;
+        }
+    }
 }

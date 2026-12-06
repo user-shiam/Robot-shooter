@@ -1,0 +1,45 @@
+name: Publish reviewed Robot Shooter WebGL
+on:
+  workflow_dispatch:
+    inputs:
+      artwork_rights_confirmed:
+        description: "All bundled art, music, fonts and effects have documented redistribution permission"
+        required: true
+        type: boolean
+        default: false
+      browser_validation_confirmed:
+        description: "This exact webgl/ build has passed the documented browser checks"
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: robot-shooter-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: inputs.artwork_rights_confirmed && inputs.browser_validation_confirmed
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Require prepared WebGL files
+        run: |
+          test -f webgl/index.html
+          test -d webgl/Build
+          test -f webgl/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: webgl
+      - name: Deploy reviewed game
+        id: deployment
+        uses: actions/deploy-pages@v4

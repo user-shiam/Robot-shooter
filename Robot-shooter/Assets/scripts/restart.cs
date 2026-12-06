@@ -1,29 +1,20 @@
-﻿using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-
-public class restart : MonoBehaviour {
-
-	public float restartTime;
-	bool restartNow=false;
-	float resetTime;
-
-	// Use this for initialization
-	void Start () {
-		
-	}
-	
-	// Update is called once per frame
-	void Update () {
-		if (restartNow && restartTime <=Time.time) {
-		
-			Application.LoadLevel (Application.loadedLevel);
-		}
-		
-	}
-	public void restartGame(){
-		restartNow = true;
-		resetTime = Time.time + restartTime;
-	
-	}
+using UnityEngine.SceneManagement;
+public class restart : MonoBehaviour
+{
+    public float restartTime = 1;
+    bool restartNow; float resetTime;
+    void Update()
+    {
+        if (restartNow && Time.time >= resetTime)
+        {
+            restartNow = false; Time.timeScale = 1;
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        }
+    }
+    public void restartGame()
+    {
+        if (restartNow) return;
+        resetTime = Time.time + Mathf.Max(0, restartTime); restartNow = true;
+    }
 }

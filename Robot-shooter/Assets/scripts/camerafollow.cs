@@ -21,7 +21,7 @@ public class camerafollow : MonoBehaviour {
 	// Update is called once per frame
 	void FixedUpdate ()
 	{
-		if (transform != null) {
+		if (target != null) {
 		
 			Vector3 targetcamp = target.position + offset;
 			if (transform != null) {

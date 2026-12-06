@@ -1,28 +1,13 @@
-﻿using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-
-public class projecttilecontroller : MonoBehaviour {
-	public float bulltespeed;
-	Rigidbody2D myrb;
-
-	// Use this for initialization
-	void Awake () {
-		myrb = GetComponent<Rigidbody2D> ();
-
-		if(transform.localRotation.z>0)
-		myrb.AddForce (new Vector2 (-1, 0) * bulltespeed, ForceMode2D.Impulse);
-		else
-			myrb.AddForce (new Vector2 (1, 0) * bulltespeed, ForceMode2D.Impulse);
-	}
-	
-	// Update is called once per frame
-	void Update () { 
-		
-	}
-	public void removeforec()
-	{
-		myrb.velocity = new Vector2 (0, 0);
-	}
-
+public class projecttilecontroller : MonoBehaviour
+{
+    public float bulltespeed;
+    Rigidbody2D body;
+    void Awake()
+    {
+        body = GetComponent<Rigidbody2D>(); body.gravityScale = 0;
+        body.linearVelocity = (Vector2)transform.right * Mathf.Clamp(bulltespeed, 14, 30);
+        Destroy(gameObject, 2.5f);
+    }
+    public void removeforec() { if (body) body.linearVelocity = Vector2.zero; }
 }

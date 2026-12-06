@@ -91,3 +91,7 @@
 *.mb filter=lfs diff=lfs merge=lfs -text
 *.so filter=lfs diff=lfs merge=lfs -text
 *.ma filter=lfs diff=lfs merge=lfs -text
+
+# Keep the website's small loading images directly available to GitHub Pages.
+/webgl/TemplateData/*.png -filter -diff -merge -text
+/docs/TemplateData/*.png -filter -diff -merge -text

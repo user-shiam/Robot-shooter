@@ -1,42 +1,18 @@
-﻿using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-
-public class enemyDamage : MonoBehaviour {
-
-	public float damage;
-	public float damagerate;
-	public float pushBackForec;
-
-
-	float nextdamage;
-	// Use this for initialization
-	void Start () {
-		nextdamage = 0f;
-		
-	}
-	
-	// Update is called once per frame
-	void Update () {
-		
-	}
-	void OnTriggerStay2D(Collider2D other){
-	
-		if((other.tag=="Player") && nextdamage<Time.time){
-			playerhealth thePlayerh = other.gameObject.GetComponent<playerhealth>();
-			thePlayerh.addDamage (damage);
-			nextdamage = Time.time + damagerate;
-			pushBack (other.transform);
-		}
-	
-	}
-	void pushBack(Transform pushObject){
-	
-		Vector2 pushDirection = new Vector2 (0,(pushObject.position.x-transform.position.x)).normalized;
-		pushDirection *= pushBackForec;
-
-		Rigidbody2D PushRB = pushObject.gameObject.GetComponent<Rigidbody2D> ();
-		PushRB.velocity = Vector2.zero;
-		PushRB.AddForce (pushDirection,ForceMode2D.Impulse);
-	}
+public class enemyDamage : MonoBehaviour
+{
+    public float damage, damagerate, pushBackForec;
+    float nextdamage;
+    public void ArmAfter(float seconds){nextdamage=Time.time+Mathf.Max(0,seconds);}
+    void OnTriggerStay2D(Collider2D other)
+    {
+        var health = other.GetComponentInParent<playerhealth>();
+        if (!health || health.IsDead || Time.time < nextdamage) return;
+        if (Mathf.Abs(health.transform.position.x-transform.position.x)>1.3f || Mathf.Abs(health.transform.position.y-transform.position.y)>1.8f) return;
+        nextdamage = Time.time + Mathf.Max(0.1f, damagerate);
+        health.addDamage(damage);
+        var body = other.attachedRigidbody;
+        if (body && !health.IsDead)
+            body.AddForce(new Vector2(Mathf.Sign(body.position.x - transform.position.x), 0.25f) * Mathf.Min(pushBackForec, 5), ForceMode2D.Impulse);
+    }
 }

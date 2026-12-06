@@ -1,167 +1,480 @@
 fileFormatVersion: 2
 guid: 3fd4a1f1b2b674345a8f153d3fa4a756
-timeCreated: 1491723582
-licenseType: Free
 TextureImporter:
-  fileIDToRecycleName:
-    21300000: PC Computer - MapleStory - Jr Balrog 1_0
-    21300002: PC Computer - MapleStory - Jr Balrog 1_1
-    21300004: PC Computer - MapleStory - Jr Balrog 1_2
-    21300006: PC Computer - MapleStory - Jr Balrog 1_3
-    21300008: PC Computer - MapleStory - Jr Balrog 1_4
-    21300010: PC Computer - MapleStory - Jr Balrog 1_5
-    21300012: PC Computer - MapleStory - Jr Balrog 1_6
-    21300014: PC Computer - MapleStory - Jr Balrog 1_7
-    21300016: PC Computer - MapleStory - Jr Balrog 1_8
-    21300018: PC Computer - MapleStory - Jr Balrog 1_9
-    21300020: PC Computer - MapleStory - Jr Balrog 1_10
-    21300022: PC Computer - MapleStory - Jr Balrog 1_11
-    21300024: PC Computer - MapleStory - Jr Balrog 1_12
-    21300026: PC Computer - MapleStory - Jr Balrog 1_13
-    21300028: PC Computer - MapleStory - Jr Balrog 1_14
-    21300030: PC Computer - MapleStory - Jr Balrog 1_15
-    21300032: PC Computer - MapleStory - Jr Balrog 1_16
-    21300034: PC Computer - MapleStory - Jr Balrog 1_17
-    21300036: PC Computer - MapleStory - Jr Balrog 1_18
-    21300038: PC Computer - MapleStory - Jr Balrog 1_19
-    21300040: PC Computer - MapleStory - Jr Balrog 1_20
-    21300042: PC Computer - MapleStory - Jr Balrog 1_21
-    21300044: PC Computer - MapleStory - Jr Balrog 1_22
-    21300046: PC Computer - MapleStory - Jr Balrog 1_23
-    21300048: PC Computer - MapleStory - Jr Balrog 1_24
-    21300050: PC Computer - MapleStory - Jr Balrog 1_25
-    21300052: PC Computer - MapleStory - Jr Balrog 1_26
-    21300054: PC Computer - MapleStory - Jr Balrog 1_27
-    21300056: PC Computer - MapleStory - Jr Balrog 1_28
-    21300058: PC Computer - MapleStory - Jr Balrog 1_29
-    21300060: PC Computer - MapleStory - Jr Balrog 1_30
-    21300062: PC Computer - MapleStory - Jr Balrog 1_31
-    21300064: PC Computer - MapleStory - Jr Balrog 1_32
-    21300066: PC Computer - MapleStory - Jr Balrog 1_33
-    21300068: PC Computer - MapleStory - Jr Balrog 1_34
-    21300070: PC Computer - MapleStory - Jr Balrog 1_35
-    21300072: PC Computer - MapleStory - Jr Balrog 1_36
-    21300074: PC Computer - MapleStory - Jr Balrog 1_37
-    21300076: PC Computer - MapleStory - Jr Balrog 1_38
-    21300078: PC Computer - MapleStory - Jr Balrog 1_39
-    21300080: PC Computer - MapleStory - Jr Balrog 1_40
-    21300082: PC Computer - MapleStory - Jr Balrog 1_41
-    21300084: PC Computer - MapleStory - Jr Balrog 1_42
-    21300086: PC Computer - MapleStory - Jr Balrog 1_43
-    21300088: PC Computer - MapleStory - Jr Balrog 1_44
-    21300090: PC Computer - MapleStory - Jr Balrog 1_45
-    21300092: PC Computer - MapleStory - Jr Balrog 1_46
-    21300094: PC Computer - MapleStory - Jr Balrog 1_47
-    21300096: PC Computer - MapleStory - Jr Balrog 1_48
-    21300098: PC Computer - MapleStory - Jr Balrog 1_49
-    21300100: PC Computer - MapleStory - Jr Balrog 1_50
-    21300102: PC Computer - MapleStory - Jr Balrog 1_51
-    21300104: PC Computer - MapleStory - Jr Balrog 1_52
-    21300106: PC Computer - MapleStory - Jr Balrog 1_53
-    21300108: PC Computer - MapleStory - Jr Balrog 1_54
-    21300110: PC Computer - MapleStory - Jr Balrog 1_55
-    21300112: PC Computer - MapleStory - Jr Balrog 1_56
-    21300114: PC Computer - MapleStory - Jr Balrog 1_57
-    21300116: PC Computer - MapleStory - Jr Balrog 1_58
-    21300118: PC Computer - MapleStory - Jr Balrog 1_59
-    21300120: PC Computer - MapleStory - Jr Balrog 1_60
-    21300122: PC Computer - MapleStory - Jr Balrog 1_61
-    21300124: PC Computer - MapleStory - Jr Balrog 1_62
-    21300126: PC Computer - MapleStory - Jr Balrog 1_63
-    21300128: PC Computer - MapleStory - Jr Balrog 1_64
-    21300130: PC Computer - MapleStory - Jr Balrog 1_65
-    21300132: PC Computer - MapleStory - Jr Balrog 1_66
-    21300134: PC Computer - MapleStory - Jr Balrog 1_67
-    21300136: PC Computer - MapleStory - Jr Balrog 1_68
-    21300138: PC Computer - MapleStory - Jr Balrog 1_69
-    21300140: PC Computer - MapleStory - Jr Balrog 1_70
-    21300142: PC Computer - MapleStory - Jr Balrog 1_71
-    21300144: PC Computer - MapleStory - Jr Balrog 1_72
-    21300146: PC Computer - MapleStory - Jr Balrog 1_73
-    21300148: PC Computer - MapleStory - Jr Balrog 1_74
-    21300150: PC Computer - MapleStory - Jr Balrog 1_75
-    21300152: PC Computer - MapleStory - Jr Balrog 1_76
-    21300154: PC Computer - MapleStory - Jr Balrog 1_77
-    21300156: PC Computer - MapleStory - Jr Balrog 1_78
-    21300158: PC Computer - MapleStory - Jr Balrog 1_79
-    21300160: PC Computer - MapleStory - Jr Balrog 1_80
-    21300162: PC Computer - MapleStory - Jr Balrog 1_81
-    21300164: PC Computer - MapleStory - Jr Balrog 1_82
-    21300166: PC Computer - MapleStory - Jr Balrog 1_83
-    21300168: PC Computer - MapleStory - Jr Balrog 1_84
-    21300170: PC Computer - MapleStory - Jr Balrog 1_85
-    21300172: PC Computer - MapleStory - Jr Balrog 1_86
-    21300174: PC Computer - MapleStory - Jr Balrog 1_87
-    21300176: PC Computer - MapleStory - Jr Balrog 1_88
-    21300178: PC Computer - MapleStory - Jr Balrog 1_89
-    21300180: PC Computer - MapleStory - Jr Balrog 1_90
-    21300182: PC Computer - MapleStory - Jr Balrog 1_91
-    21300184: PC Computer - MapleStory - Jr Balrog 1_92
-    21300186: PC Computer - MapleStory - Jr Balrog 1_93
-    21300188: PC Computer - MapleStory - Jr Balrog 1_94
-    21300190: PC Computer - MapleStory - Jr Balrog 1_95
-    21300192: PC Computer - MapleStory - Jr Balrog 1_96
-    21300194: PC Computer - MapleStory - Jr Balrog 1_97
-    21300196: PC Computer - MapleStory - Jr Balrog 1_98
-    21300198: PC Computer - MapleStory - Jr Balrog 1_99
-    21300200: PC Computer - MapleStory - Jr Balrog 1_100
-    21300202: PC Computer - MapleStory - Jr Balrog 1_101
-    21300204: PC Computer - MapleStory - Jr Balrog 1_102
-    21300206: PC Computer - MapleStory - Jr Balrog 1_103
-    21300208: PC Computer - MapleStory - Jr Balrog 1_104
-    21300210: PC Computer - MapleStory - Jr Balrog 1_105
-    21300212: PC Computer - MapleStory - Jr Balrog 1_106
-    21300214: PC Computer - MapleStory - Jr Balrog 1_107
-    21300216: PC Computer - MapleStory - Jr Balrog 1_108
-    21300218: PC Computer - MapleStory - Jr Balrog 1_109
-    21300220: PC Computer - MapleStory - Jr Balrog 1_110
-    21300222: PC Computer - MapleStory - Jr Balrog 1_111
-    21300224: PC Computer - MapleStory - Jr Balrog 1_112
-    21300226: PC Computer - MapleStory - Jr Balrog 1_113
-    21300228: PC Computer - MapleStory - Jr Balrog 1_114
-    21300230: PC Computer - MapleStory - Jr Balrog 1_115
-    21300232: PC Computer - MapleStory - Jr Balrog 1_116
-    21300234: PC Computer - MapleStory - Jr Balrog 1_117
-    21300236: PC Computer - MapleStory - Jr Balrog 1_118
-    21300238: PC Computer - MapleStory - Jr Balrog 1_119
-    21300240: PC Computer - MapleStory - Jr Balrog 1_120
-    21300242: PC Computer - MapleStory - Jr Balrog 1_121
-    21300244: PC Computer - MapleStory - Jr Balrog 1_122
-    21300246: PC Computer - MapleStory - Jr Balrog 1_123
-    21300248: PC Computer - MapleStory - Jr Balrog 1_124
-    21300250: PC Computer - MapleStory - Jr Balrog 1_125
-    21300252: PC Computer - MapleStory - Jr Balrog 1_126
-    21300254: PC Computer - MapleStory - Jr Balrog 1_127
-    21300256: PC Computer - MapleStory - Jr Balrog 1_128
-    21300258: PC Computer - MapleStory - Jr Balrog 1_129
-    21300260: PC Computer - MapleStory - Jr Balrog 1_130
-    21300262: PC Computer - MapleStory - Jr Balrog 1_131
-    21300264: PC Computer - MapleStory - Jr Balrog 1_132
-    21300266: PC Computer - MapleStory - Jr Balrog 1_133
-    21300268: PC Computer - MapleStory - Jr Balrog 1_134
-    21300270: PC Computer - MapleStory - Jr Balrog 1_135
-    21300272: PC Computer - MapleStory - Jr Balrog 1_136
-    21300274: PC Computer - MapleStory - Jr Balrog 1_137
-    21300276: PC Computer - MapleStory - Jr Balrog 1_138
-    21300278: PC Computer - MapleStory - Jr Balrog 1_139
-    21300280: PC Computer - MapleStory - Jr Balrog 1_140
-    21300282: PC Computer - MapleStory - Jr Balrog 1_141
-    21300284: PC Computer - MapleStory - Jr Balrog 1_142
-    21300286: PC Computer - MapleStory - Jr Balrog 1_143
-    21300288: PC Computer - MapleStory - Jr Balrog 1_144
-    21300290: PC Computer - MapleStory - Jr Balrog 1_145
-    21300292: PC Computer - MapleStory - Jr Balrog 1_146
-    21300294: PC Computer - MapleStory - Jr Balrog 1_147
-    21300296: PC Computer - MapleStory - Jr Balrog 1_148
-    21300298: PC Computer - MapleStory - Jr Balrog 1_149
-    21300300: PC Computer - MapleStory - Jr Balrog 1_150
-    21300302: PC Computer - MapleStory - Jr Balrog 1_151
-    21300304: PC Computer - MapleStory - Jr Balrog 1_152
-    21300306: PC Computer - MapleStory - Jr Balrog 1_153
-    21300308: PC Computer - MapleStory - Jr Balrog 1_154
-    21300310: PC Computer - MapleStory - Jr Balrog 1_155
-    21300312: PC Computer - MapleStory - Jr Balrog 1_156
-  serializedVersion: 4
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: PC Computer - MapleStory - Jr Balrog 1_0
+  - first:
+      213: 21300002
+    second: PC Computer - MapleStory - Jr Balrog 1_1
+  - first:
+      213: 21300004
+    second: PC Computer - MapleStory - Jr Balrog 1_2
+  - first:
+      213: 21300006
+    second: PC Computer - MapleStory - Jr Balrog 1_3
+  - first:
+      213: 21300008
+    second: PC Computer - MapleStory - Jr Balrog 1_4
+  - first:
+      213: 21300010
+    second: PC Computer - MapleStory - Jr Balrog 1_5
+  - first:
+      213: 21300012
+    second: PC Computer - MapleStory - Jr Balrog 1_6
+  - first:
+      213: 21300014
+    second: PC Computer - MapleStory - Jr Balrog 1_7
+  - first:
+      213: 21300016
+    second: PC Computer - MapleStory - Jr Balrog 1_8
+  - first:
+      213: 21300018
+    second: PC Computer - MapleStory - Jr Balrog 1_9
+  - first:
+      213: 21300020
+    second: PC Computer - MapleStory - Jr Balrog 1_10
+  - first:
+      213: 21300022
+    second: PC Computer - MapleStory - Jr Balrog 1_11
+  - first:
+      213: 21300024
+    second: PC Computer - MapleStory - Jr Balrog 1_12
+  - first:
+      213: 21300026
+    second: PC Computer - MapleStory - Jr Balrog 1_13
+  - first:
+      213: 21300028
+    second: PC Computer - MapleStory - Jr Balrog 1_14
+  - first:
+      213: 21300030
+    second: PC Computer - MapleStory - Jr Balrog 1_15
+  - first:
+      213: 21300032
+    second: PC Computer - MapleStory - Jr Balrog 1_16
+  - first:
+      213: 21300034
+    second: PC Computer - MapleStory - Jr Balrog 1_17
+  - first:
+      213: 21300036
+    second: PC Computer - MapleStory - Jr Balrog 1_18
+  - first:
+      213: 21300038
+    second: PC Computer - MapleStory - Jr Balrog 1_19
+  - first:
+      213: 21300040
+    second: PC Computer - MapleStory - Jr Balrog 1_20
+  - first:
+      213: 21300042
+    second: PC Computer - MapleStory - Jr Balrog 1_21
+  - first:
+      213: 21300044
+    second: PC Computer - MapleStory - Jr Balrog 1_22
+  - first:
+      213: 21300046
+    second: PC Computer - MapleStory - Jr Balrog 1_23
+  - first:
+      213: 21300048
+    second: PC Computer - MapleStory - Jr Balrog 1_24
+  - first:
+      213: 21300050
+    second: PC Computer - MapleStory - Jr Balrog 1_25
+  - first:
+      213: 21300052
+    second: PC Computer - MapleStory - Jr Balrog 1_26
+  - first:
+      213: 21300054
+    second: PC Computer - MapleStory - Jr Balrog 1_27
+  - first:
+      213: 21300056
+    second: PC Computer - MapleStory - Jr Balrog 1_28
+  - first:
+      213: 21300058
+    second: PC Computer - MapleStory - Jr Balrog 1_29
+  - first:
+      213: 21300060
+    second: PC Computer - MapleStory - Jr Balrog 1_30
+  - first:
+      213: 21300062
+    second: PC Computer - MapleStory - Jr Balrog 1_31
+  - first:
+      213: 21300064
+    second: PC Computer - MapleStory - Jr Balrog 1_32
+  - first:
+      213: 21300066
+    second: PC Computer - MapleStory - Jr Balrog 1_33
+  - first:
+      213: 21300068
+    second: PC Computer - MapleStory - Jr Balrog 1_34
+  - first:
+      213: 21300070
+    second: PC Computer - MapleStory - Jr Balrog 1_35
+  - first:
+      213: 21300072
+    second: PC Computer - MapleStory - Jr Balrog 1_36
+  - first:
+      213: 21300074
+    second: PC Computer - MapleStory - Jr Balrog 1_37
+  - first:
+      213: 21300076
+    second: PC Computer - MapleStory - Jr Balrog 1_38
+  - first:
+      213: 21300078
+    second: PC Computer - MapleStory - Jr Balrog 1_39
+  - first:
+      213: 21300080
+    second: PC Computer - MapleStory - Jr Balrog 1_40
+  - first:
+      213: 21300082
+    second: PC Computer - MapleStory - Jr Balrog 1_41
+  - first:
+      213: 21300084
+    second: PC Computer - MapleStory - Jr Balrog 1_42
+  - first:
+      213: 21300086
+    second: PC Computer - MapleStory - Jr Balrog 1_43
+  - first:
+      213: 21300088
+    second: PC Computer - MapleStory - Jr Balrog 1_44
+  - first:
+      213: 21300090
+    second: PC Computer - MapleStory - Jr Balrog 1_45
+  - first:
+      213: 21300092
+    second: PC Computer - MapleStory - Jr Balrog 1_46
+  - first:
+      213: 21300094
+    second: PC Computer - MapleStory - Jr Balrog 1_47
+  - first:
+      213: 21300096
+    second: PC Computer - MapleStory - Jr Balrog 1_48
+  - first:
+      213: 21300098
+    second: PC Computer - MapleStory - Jr Balrog 1_49
+  - first:
+      213: 21300100
+    second: PC Computer - MapleStory - Jr Balrog 1_50
+  - first:
+      213: 21300102
+    second: PC Computer - MapleStory - Jr Balrog 1_51
+  - first:
+      213: 21300104
+    second: PC Computer - MapleStory - Jr Balrog 1_52
+  - first:
+      213: 21300106
+    second: PC Computer - MapleStory - Jr Balrog 1_53
+  - first:
+      213: 21300108
+    second: PC Computer - MapleStory - Jr Balrog 1_54
+  - first:
+      213: 21300110
+    second: PC Computer - MapleStory - Jr Balrog 1_55
+  - first:
+      213: 21300112
+    second: PC Computer - MapleStory - Jr Balrog 1_56
+  - first:
+      213: 21300114
+    second: PC Computer - MapleStory - Jr Balrog 1_57
+  - first:
+      213: 21300116
+    second: PC Computer - MapleStory - Jr Balrog 1_58
+  - first:
+      213: 21300118
+    second: PC Computer - MapleStory - Jr Balrog 1_59
+  - first:
+      213: 21300120
+    second: PC Computer - MapleStory - Jr Balrog 1_60
+  - first:
+      213: 21300122
+    second: PC Computer - MapleStory - Jr Balrog 1_61
+  - first:
+      213: 21300124
+    second: PC Computer - MapleStory - Jr Balrog 1_62
+  - first:
+      213: 21300126
+    second: PC Computer - MapleStory - Jr Balrog 1_63
+  - first:
+      213: 21300128
+    second: PC Computer - MapleStory - Jr Balrog 1_64
+  - first:
+      213: 21300130
+    second: PC Computer - MapleStory - Jr Balrog 1_65
+  - first:
+      213: 21300132
+    second: PC Computer - MapleStory - Jr Balrog 1_66
+  - first:
+      213: 21300134
+    second: PC Computer - MapleStory - Jr Balrog 1_67
+  - first:
+      213: 21300136
+    second: PC Computer - MapleStory - Jr Balrog 1_68
+  - first:
+      213: 21300138
+    second: PC Computer - MapleStory - Jr Balrog 1_69
+  - first:
+      213: 21300140
+    second: PC Computer - MapleStory - Jr Balrog 1_70
+  - first:
+      213: 21300142
+    second: PC Computer - MapleStory - Jr Balrog 1_71
+  - first:
+      213: 21300144
+    second: PC Computer - MapleStory - Jr Balrog 1_72
+  - first:
+      213: 21300146
+    second: PC Computer - MapleStory - Jr Balrog 1_73
+  - first:
+      213: 21300148
+    second: PC Computer - MapleStory - Jr Balrog 1_74
+  - first:
+      213: 21300150
+    second: PC Computer - MapleStory - Jr Balrog 1_75
+  - first:
+      213: 21300152
+    second: PC Computer - MapleStory - Jr Balrog 1_76
+  - first:
+      213: 21300154
+    second: PC Computer - MapleStory - Jr Balrog 1_77
+  - first:
+      213: 21300156
+    second: PC Computer - MapleStory - Jr Balrog 1_78
+  - first:
+      213: 21300158
+    second: PC Computer - MapleStory - Jr Balrog 1_79
+  - first:
+      213: 21300160
+    second: PC Computer - MapleStory - Jr Balrog 1_80
+  - first:
+      213: 21300162
+    second: PC Computer - MapleStory - Jr Balrog 1_81
+  - first:
+      213: 21300164
+    second: PC Computer - MapleStory - Jr Balrog 1_82
+  - first:
+      213: 21300166
+    second: PC Computer - MapleStory - Jr Balrog 1_83
+  - first:
+      213: 21300168
+    second: PC Computer - MapleStory - Jr Balrog 1_84
+  - first:
+      213: 21300170
+    second: PC Computer - MapleStory - Jr Balrog 1_85
+  - first:
+      213: 21300172
+    second: PC Computer - MapleStory - Jr Balrog 1_86
+  - first:
+      213: 21300174
+    second: PC Computer - MapleStory - Jr Balrog 1_87
+  - first:
+      213: 21300176
+    second: PC Computer - MapleStory - Jr Balrog 1_88
+  - first:
+      213: 21300178
+    second: PC Computer - MapleStory - Jr Balrog 1_89
+  - first:
+      213: 21300180
+    second: PC Computer - MapleStory - Jr Balrog 1_90
+  - first:
+      213: 21300182
+    second: PC Computer - MapleStory - Jr Balrog 1_91
+  - first:
+      213: 21300184
+    second: PC Computer - MapleStory - Jr Balrog 1_92
+  - first:
+      213: 21300186
+    second: PC Computer - MapleStory - Jr Balrog 1_93
+  - first:
+      213: 21300188
+    second: PC Computer - MapleStory - Jr Balrog 1_94
+  - first:
+      213: 21300190
+    second: PC Computer - MapleStory - Jr Balrog 1_95
+  - first:
+      213: 21300192
+    second: PC Computer - MapleStory - Jr Balrog 1_96
+  - first:
+      213: 21300194
+    second: PC Computer - MapleStory - Jr Balrog 1_97
+  - first:
+      213: 21300196
+    second: PC Computer - MapleStory - Jr Balrog 1_98
+  - first:
+      213: 21300198
+    second: PC Computer - MapleStory - Jr Balrog 1_99
+  - first:
+      213: 21300200
+    second: PC Computer - MapleStory - Jr Balrog 1_100
+  - first:
+      213: 21300202
+    second: PC Computer - MapleStory - Jr Balrog 1_101
+  - first:
+      213: 21300204
+    second: PC Computer - MapleStory - Jr Balrog 1_102
+  - first:
+      213: 21300206
+    second: PC Computer - MapleStory - Jr Balrog 1_103
+  - first:
+      213: 21300208
+    second: PC Computer - MapleStory - Jr Balrog 1_104
+  - first:
+      213: 21300210
+    second: PC Computer - MapleStory - Jr Balrog 1_105
+  - first:
+      213: 21300212
+    second: PC Computer - MapleStory - Jr Balrog 1_106
+  - first:
+      213: 21300214
+    second: PC Computer - MapleStory - Jr Balrog 1_107
+  - first:
+      213: 21300216
+    second: PC Computer - MapleStory - Jr Balrog 1_108
+  - first:
+      213: 21300218
+    second: PC Computer - MapleStory - Jr Balrog 1_109
+  - first:
+      213: 21300220
+    second: PC Computer - MapleStory - Jr Balrog 1_110
+  - first:
+      213: 21300222
+    second: PC Computer - MapleStory - Jr Balrog 1_111
+  - first:
+      213: 21300224
+    second: PC Computer - MapleStory - Jr Balrog 1_112
+  - first:
+      213: 21300226
+    second: PC Computer - MapleStory - Jr Balrog 1_113
+  - first:
+      213: 21300228
+    second: PC Computer - MapleStory - Jr Balrog 1_114
+  - first:
+      213: 21300230
+    second: PC Computer - MapleStory - Jr Balrog 1_115
+  - first:
+      213: 21300232
+    second: PC Computer - MapleStory - Jr Balrog 1_116
+  - first:
+      213: 21300234
+    second: PC Computer - MapleStory - Jr Balrog 1_117
+  - first:
+      213: 21300236
+    second: PC Computer - MapleStory - Jr Balrog 1_118
+  - first:
+      213: 21300238
+    second: PC Computer - MapleStory - Jr Balrog 1_119
+  - first:
+      213: 21300240
+    second: PC Computer - MapleStory - Jr Balrog 1_120
+  - first:
+      213: 21300242
+    second: PC Computer - MapleStory - Jr Balrog 1_121
+  - first:
+      213: 21300244
+    second: PC Computer - MapleStory - Jr Balrog 1_122
+  - first:
+      213: 21300246
+    second: PC Computer - MapleStory - Jr Balrog 1_123
+  - first:
+      213: 21300248
+    second: PC Computer - MapleStory - Jr Balrog 1_124
+  - first:
+      213: 21300250
+    second: PC Computer - MapleStory - Jr Balrog 1_125
+  - first:
+      213: 21300252
+    second: PC Computer - MapleStory - Jr Balrog 1_126
+  - first:
+      213: 21300254
+    second: PC Computer - MapleStory - Jr Balrog 1_127
+  - first:
+      213: 21300256
+    second: PC Computer - MapleStory - Jr Balrog 1_128
+  - first:
+      213: 21300258
+    second: PC Computer - MapleStory - Jr Balrog 1_129
+  - first:
+      213: 21300260
+    second: PC Computer - MapleStory - Jr Balrog 1_130
+  - first:
+      213: 21300262
+    second: PC Computer - MapleStory - Jr Balrog 1_131
+  - first:
+      213: 21300264
+    second: PC Computer - MapleStory - Jr Balrog 1_132
+  - first:
+      213: 21300266
+    second: PC Computer - MapleStory - Jr Balrog 1_133
+  - first:
+      213: 21300268
+    second: PC Computer - MapleStory - Jr Balrog 1_134
+  - first:
+      213: 21300270
+    second: PC Computer - MapleStory - Jr Balrog 1_135
+  - first:
+      213: 21300272
+    second: PC Computer - MapleStory - Jr Balrog 1_136
+  - first:
+      213: 21300274
+    second: PC Computer - MapleStory - Jr Balrog 1_137
+  - first:
+      213: 21300276
+    second: PC Computer - MapleStory - Jr Balrog 1_138
+  - first:
+      213: 21300278
+    second: PC Computer - MapleStory - Jr Balrog 1_139
+  - first:
+      213: 21300280
+    second: PC Computer - MapleStory - Jr Balrog 1_140
+  - first:
+      213: 21300282
+    second: PC Computer - MapleStory - Jr Balrog 1_141
+  - first:
+      213: 21300284
+    second: PC Computer - MapleStory - Jr Balrog 1_142
+  - first:
+      213: 21300286
+    second: PC Computer - MapleStory - Jr Balrog 1_143
+  - first:
+      213: 21300288
+    second: PC Computer - MapleStory - Jr Balrog 1_144
+  - first:
+      213: 21300290
+    second: PC Computer - MapleStory - Jr Balrog 1_145
+  - first:
+      213: 21300292
+    second: PC Computer - MapleStory - Jr Balrog 1_146
+  - first:
+      213: 21300294
+    second: PC Computer - MapleStory - Jr Balrog 1_147
+  - first:
+      213: 21300296
+    second: PC Computer - MapleStory - Jr Balrog 1_148
+  - first:
+      213: 21300298
+    second: PC Computer - MapleStory - Jr Balrog 1_149
+  - first:
+      213: 21300300
+    second: PC Computer - MapleStory - Jr Balrog 1_150
+  - first:
+      213: 21300302
+    second: PC Computer - MapleStory - Jr Balrog 1_151
+  - first:
+      213: 21300304
+    second: PC Computer - MapleStory - Jr Balrog 1_152
+  - first:
+      213: 21300306
+    second: PC Computer - MapleStory - Jr Balrog 1_153
+  - first:
+      213: 21300308
+    second: PC Computer - MapleStory - Jr Balrog 1_154
+  - first:
+      213: 21300310
+    second: PC Computer - MapleStory - Jr Balrog 1_155
+  - first:
+      213: 21300312
+    second: PC Computer - MapleStory - Jr Balrog 1_156
+  externalObjects: {}
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -169,6 +482,8 @@ TextureImporter:
     linearTexture: 0
     fadeOut: 0
     borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
     mipMapFadeDistanceStart: 1
     mipMapFadeDistanceEnd: 3
   bumpmap:
@@ -176,7 +491,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -184,10 +504,13 @@ TextureImporter:
   textureFormat: 1
   maxTextureSize: 2048
   textureSettings:
-    filterMode: -1
-    aniso: -1
-    mipBias: -1
-    wrapMode: 1
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -196,41 +519,79 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
-  - buildTarget: DefaultTexturePlatform
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
-  - buildTarget: Standalone
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
     maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
-  - buildTarget: Android
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Android
     maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -245,8 +606,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 02305410000000000800000000000000
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_1
       rect:
@@ -258,8 +628,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 22305410000000000800000000000000
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_2
       rect:
@@ -271,8 +650,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 42305410000000000800000000000000
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_3
       rect:
@@ -284,8 +672,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 62305410000000000800000000000000
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_4
       rect:
@@ -297,8 +694,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 82305410000000000800000000000000
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_5
       rect:
@@ -310,8 +716,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a2305410000000000800000000000000
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_6
       rect:
@@ -323,8 +738,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c2305410000000000800000000000000
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_7
       rect:
@@ -336,8 +760,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e2305410000000000800000000000000
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_8
       rect:
@@ -349,8 +782,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 03305410000000000800000000000000
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_9
       rect:
@@ -362,8 +804,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 23305410000000000800000000000000
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_10
       rect:
@@ -375,8 +826,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 43305410000000000800000000000000
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_11
       rect:
@@ -388,8 +848,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 63305410000000000800000000000000
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_12
       rect:
@@ -401,8 +870,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 83305410000000000800000000000000
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_13
       rect:
@@ -414,8 +892,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a3305410000000000800000000000000
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_14
       rect:
@@ -427,8 +914,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c3305410000000000800000000000000
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_15
       rect:
@@ -440,8 +936,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e3305410000000000800000000000000
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_16
       rect:
@@ -453,8 +958,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 04305410000000000800000000000000
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_17
       rect:
@@ -466,8 +980,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 24305410000000000800000000000000
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_18
       rect:
@@ -479,8 +1002,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 44305410000000000800000000000000
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_19
       rect:
@@ -492,8 +1024,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 64305410000000000800000000000000
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_20
       rect:
@@ -505,8 +1046,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 84305410000000000800000000000000
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_21
       rect:
@@ -518,8 +1068,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a4305410000000000800000000000000
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_22
       rect:
@@ -531,8 +1090,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c4305410000000000800000000000000
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_23
       rect:
@@ -544,8 +1112,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e4305410000000000800000000000000
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_24
       rect:
@@ -557,8 +1134,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 05305410000000000800000000000000
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_25
       rect:
@@ -570,8 +1156,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 25305410000000000800000000000000
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_26
       rect:
@@ -583,8 +1178,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 45305410000000000800000000000000
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_27
       rect:
@@ -596,8 +1200,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 65305410000000000800000000000000
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_28
       rect:
@@ -609,8 +1222,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 85305410000000000800000000000000
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_29
       rect:
@@ -622,8 +1244,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a5305410000000000800000000000000
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_30
       rect:
@@ -635,8 +1266,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c5305410000000000800000000000000
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_31
       rect:
@@ -648,8 +1288,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e5305410000000000800000000000000
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_32
       rect:
@@ -661,8 +1310,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 06305410000000000800000000000000
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_33
       rect:
@@ -674,8 +1332,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 26305410000000000800000000000000
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_34
       rect:
@@ -687,8 +1354,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 46305410000000000800000000000000
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_35
       rect:
@@ -700,8 +1376,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 66305410000000000800000000000000
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_36
       rect:
@@ -713,8 +1398,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 86305410000000000800000000000000
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_37
       rect:
@@ -726,8 +1420,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a6305410000000000800000000000000
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_38
       rect:
@@ -739,8 +1442,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c6305410000000000800000000000000
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_39
       rect:
@@ -752,8 +1464,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e6305410000000000800000000000000
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_40
       rect:
@@ -765,8 +1486,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 07305410000000000800000000000000
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_41
       rect:
@@ -778,8 +1508,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 27305410000000000800000000000000
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_42
       rect:
@@ -791,8 +1530,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 47305410000000000800000000000000
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_43
       rect:
@@ -804,8 +1552,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 67305410000000000800000000000000
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_44
       rect:
@@ -817,8 +1574,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 87305410000000000800000000000000
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_45
       rect:
@@ -830,8 +1596,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a7305410000000000800000000000000
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_46
       rect:
@@ -843,8 +1618,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c7305410000000000800000000000000
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_47
       rect:
@@ -856,8 +1640,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e7305410000000000800000000000000
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_48
       rect:
@@ -869,8 +1662,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 08305410000000000800000000000000
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_49
       rect:
@@ -882,8 +1684,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 28305410000000000800000000000000
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_50
       rect:
@@ -895,8 +1706,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 48305410000000000800000000000000
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_51
       rect:
@@ -908,8 +1728,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 68305410000000000800000000000000
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_52
       rect:
@@ -921,8 +1750,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 88305410000000000800000000000000
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_53
       rect:
@@ -934,8 +1772,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a8305410000000000800000000000000
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_54
       rect:
@@ -947,8 +1794,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c8305410000000000800000000000000
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_55
       rect:
@@ -960,8 +1816,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e8305410000000000800000000000000
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_56
       rect:
@@ -973,8 +1838,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 09305410000000000800000000000000
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_57
       rect:
@@ -986,8 +1860,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 29305410000000000800000000000000
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_58
       rect:
@@ -999,8 +1882,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 49305410000000000800000000000000
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_59
       rect:
@@ -1012,8 +1904,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 69305410000000000800000000000000
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_60
       rect:
@@ -1025,8 +1926,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 89305410000000000800000000000000
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_61
       rect:
@@ -1038,8 +1948,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a9305410000000000800000000000000
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_62
       rect:
@@ -1051,8 +1970,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c9305410000000000800000000000000
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_63
       rect:
@@ -1064,8 +1992,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e9305410000000000800000000000000
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_64
       rect:
@@ -1077,8 +2014,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 0a305410000000000800000000000000
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_65
       rect:
@@ -1090,8 +2036,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 2a305410000000000800000000000000
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_66
       rect:
@@ -1103,8 +2058,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 4a305410000000000800000000000000
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_67
       rect:
@@ -1116,8 +2080,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 6a305410000000000800000000000000
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_68
       rect:
@@ -1129,8 +2102,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 8a305410000000000800000000000000
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_69
       rect:
@@ -1142,8 +2124,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: aa305410000000000800000000000000
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_70
       rect:
@@ -1155,8 +2146,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ca305410000000000800000000000000
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_71
       rect:
@@ -1168,8 +2168,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ea305410000000000800000000000000
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_72
       rect:
@@ -1181,8 +2190,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 0b305410000000000800000000000000
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_73
       rect:
@@ -1194,8 +2212,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 2b305410000000000800000000000000
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_74
       rect:
@@ -1207,8 +2234,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 4b305410000000000800000000000000
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_75
       rect:
@@ -1220,8 +2256,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 6b305410000000000800000000000000
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_76
       rect:
@@ -1233,8 +2278,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 8b305410000000000800000000000000
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_77
       rect:
@@ -1246,8 +2300,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ab305410000000000800000000000000
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_78
       rect:
@@ -1259,8 +2322,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: cb305410000000000800000000000000
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_79
       rect:
@@ -1272,8 +2344,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: eb305410000000000800000000000000
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_80
       rect:
@@ -1285,8 +2366,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 0c305410000000000800000000000000
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_81
       rect:
@@ -1298,8 +2388,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 2c305410000000000800000000000000
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_82
       rect:
@@ -1311,8 +2410,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 4c305410000000000800000000000000
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_83
       rect:
@@ -1324,8 +2432,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 6c305410000000000800000000000000
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_84
       rect:
@@ -1337,8 +2454,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 8c305410000000000800000000000000
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_85
       rect:
@@ -1350,8 +2476,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ac305410000000000800000000000000
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_86
       rect:
@@ -1363,8 +2498,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: cc305410000000000800000000000000
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_87
       rect:
@@ -1376,8 +2520,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ec305410000000000800000000000000
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_88
       rect:
@@ -1389,8 +2542,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 0d305410000000000800000000000000
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_89
       rect:
@@ -1402,8 +2564,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 2d305410000000000800000000000000
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_90
       rect:
@@ -1415,8 +2586,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 4d305410000000000800000000000000
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_91
       rect:
@@ -1428,8 +2608,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 6d305410000000000800000000000000
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_92
       rect:
@@ -1441,8 +2630,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 8d305410000000000800000000000000
+      internalID: 21300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_93
       rect:
@@ -1454,8 +2652,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ad305410000000000800000000000000
+      internalID: 21300186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_94
       rect:
@@ -1467,8 +2674,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: cd305410000000000800000000000000
+      internalID: 21300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_95
       rect:
@@ -1480,8 +2696,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ed305410000000000800000000000000
+      internalID: 21300190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_96
       rect:
@@ -1493,8 +2718,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 0e305410000000000800000000000000
+      internalID: 21300192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_97
       rect:
@@ -1506,8 +2740,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 2e305410000000000800000000000000
+      internalID: 21300194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_98
       rect:
@@ -1519,8 +2762,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 4e305410000000000800000000000000
+      internalID: 21300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_99
       rect:
@@ -1532,8 +2784,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 6e305410000000000800000000000000
+      internalID: 21300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_100
       rect:
@@ -1545,8 +2806,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 8e305410000000000800000000000000
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_101
       rect:
@@ -1558,8 +2828,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ae305410000000000800000000000000
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_102
       rect:
@@ -1571,8 +2850,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ce305410000000000800000000000000
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_103
       rect:
@@ -1584,8 +2872,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ee305410000000000800000000000000
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_104
       rect:
@@ -1597,8 +2894,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 0f305410000000000800000000000000
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_105
       rect:
@@ -1610,8 +2916,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 2f305410000000000800000000000000
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_106
       rect:
@@ -1623,8 +2938,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 4f305410000000000800000000000000
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_107
       rect:
@@ -1636,8 +2960,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 6f305410000000000800000000000000
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_108
       rect:
@@ -1649,8 +2982,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 8f305410000000000800000000000000
+      internalID: 21300216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_109
       rect:
@@ -1662,8 +3004,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: af305410000000000800000000000000
+      internalID: 21300218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_110
       rect:
@@ -1675,8 +3026,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: cf305410000000000800000000000000
+      internalID: 21300220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_111
       rect:
@@ -1688,8 +3048,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: ef305410000000000800000000000000
+      internalID: 21300222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_112
       rect:
@@ -1701,8 +3070,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 00405410000000000800000000000000
+      internalID: 21300224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_113
       rect:
@@ -1714,8 +3092,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 20405410000000000800000000000000
+      internalID: 21300226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_114
       rect:
@@ -1727,8 +3114,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 40405410000000000800000000000000
+      internalID: 21300228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_115
       rect:
@@ -1740,8 +3136,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 60405410000000000800000000000000
+      internalID: 21300230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_116
       rect:
@@ -1753,8 +3158,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 80405410000000000800000000000000
+      internalID: 21300232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_117
       rect:
@@ -1766,8 +3180,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a0405410000000000800000000000000
+      internalID: 21300234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_118
       rect:
@@ -1779,8 +3202,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c0405410000000000800000000000000
+      internalID: 21300236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_119
       rect:
@@ -1792,8 +3224,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e0405410000000000800000000000000
+      internalID: 21300238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_120
       rect:
@@ -1805,8 +3246,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 01405410000000000800000000000000
+      internalID: 21300240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_121
       rect:
@@ -1818,8 +3268,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 21405410000000000800000000000000
+      internalID: 21300242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_122
       rect:
@@ -1831,8 +3290,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 41405410000000000800000000000000
+      internalID: 21300244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_123
       rect:
@@ -1844,8 +3312,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 61405410000000000800000000000000
+      internalID: 21300246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_124
       rect:
@@ -1857,8 +3334,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 81405410000000000800000000000000
+      internalID: 21300248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_125
       rect:
@@ -1870,8 +3356,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a1405410000000000800000000000000
+      internalID: 21300250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_126
       rect:
@@ -1883,8 +3378,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c1405410000000000800000000000000
+      internalID: 21300252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_127
       rect:
@@ -1896,8 +3400,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e1405410000000000800000000000000
+      internalID: 21300254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_128
       rect:
@@ -1909,8 +3422,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 02405410000000000800000000000000
+      internalID: 21300256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_129
       rect:
@@ -1922,8 +3444,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 22405410000000000800000000000000
+      internalID: 21300258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_130
       rect:
@@ -1935,8 +3466,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 42405410000000000800000000000000
+      internalID: 21300260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_131
       rect:
@@ -1948,8 +3488,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 62405410000000000800000000000000
+      internalID: 21300262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_132
       rect:
@@ -1961,8 +3510,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 82405410000000000800000000000000
+      internalID: 21300264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_133
       rect:
@@ -1974,8 +3532,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a2405410000000000800000000000000
+      internalID: 21300266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_134
       rect:
@@ -1987,8 +3554,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c2405410000000000800000000000000
+      internalID: 21300268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_135
       rect:
@@ -2000,8 +3576,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e2405410000000000800000000000000
+      internalID: 21300270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_136
       rect:
@@ -2013,8 +3598,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 03405410000000000800000000000000
+      internalID: 21300272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_137
       rect:
@@ -2026,8 +3620,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 23405410000000000800000000000000
+      internalID: 21300274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_138
       rect:
@@ -2039,8 +3642,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 43405410000000000800000000000000
+      internalID: 21300276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_139
       rect:
@@ -2052,8 +3664,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 63405410000000000800000000000000
+      internalID: 21300278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_140
       rect:
@@ -2065,8 +3686,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 83405410000000000800000000000000
+      internalID: 21300280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_141
       rect:
@@ -2078,8 +3708,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a3405410000000000800000000000000
+      internalID: 21300282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_142
       rect:
@@ -2091,8 +3730,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c3405410000000000800000000000000
+      internalID: 21300284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_143
       rect:
@@ -2104,8 +3752,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e3405410000000000800000000000000
+      internalID: 21300286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_144
       rect:
@@ -2117,8 +3774,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 04405410000000000800000000000000
+      internalID: 21300288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_145
       rect:
@@ -2130,8 +3796,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 24405410000000000800000000000000
+      internalID: 21300290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_146
       rect:
@@ -2143,8 +3818,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 44405410000000000800000000000000
+      internalID: 21300292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_147
       rect:
@@ -2156,8 +3840,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 64405410000000000800000000000000
+      internalID: 21300294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_148
       rect:
@@ -2169,8 +3862,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 84405410000000000800000000000000
+      internalID: 21300296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_149
       rect:
@@ -2182,8 +3884,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a4405410000000000800000000000000
+      internalID: 21300298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_150
       rect:
@@ -2195,8 +3906,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c4405410000000000800000000000000
+      internalID: 21300300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_151
       rect:
@@ -2208,8 +3928,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e4405410000000000800000000000000
+      internalID: 21300302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_152
       rect:
@@ -2221,8 +3950,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 05405410000000000800000000000000
+      internalID: 21300304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_153
       rect:
@@ -2234,8 +3972,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 25405410000000000800000000000000
+      internalID: 21300306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_154
       rect:
@@ -2247,8 +3994,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 45405410000000000800000000000000
+      internalID: 21300308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_155
       rect:
@@ -2260,8 +4016,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 65405410000000000800000000000000
+      internalID: 21300310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: PC Computer - MapleStory - Jr Balrog 1_156
       rect:
@@ -2273,10 +4038,190 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 85405410000000000800000000000000
+      internalID: 21300312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
-  spritePackingTag: 
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PC Computer - MapleStory - Jr Balrog 1_0: 21300000
+      PC Computer - MapleStory - Jr Balrog 1_1: 21300002
+      PC Computer - MapleStory - Jr Balrog 1_10: 21300020
+      PC Computer - MapleStory - Jr Balrog 1_100: 21300200
+      PC Computer - MapleStory - Jr Balrog 1_101: 21300202
+      PC Computer - MapleStory - Jr Balrog 1_102: 21300204
+      PC Computer - MapleStory - Jr Balrog 1_103: 21300206
+      PC Computer - MapleStory - Jr Balrog 1_104: 21300208
+      PC Computer - MapleStory - Jr Balrog 1_105: 21300210
+      PC Computer - MapleStory - Jr Balrog 1_106: 21300212
+      PC Computer - MapleStory - Jr Balrog 1_107: 21300214
+      PC Computer - MapleStory - Jr Balrog 1_108: 21300216
+      PC Computer - MapleStory - Jr Balrog 1_109: 21300218
+      PC Computer - MapleStory - Jr Balrog 1_11: 21300022
+      PC Computer - MapleStory - Jr Balrog 1_110: 21300220
+      PC Computer - MapleStory - Jr Balrog 1_111: 21300222
+      PC Computer - MapleStory - Jr Balrog 1_112: 21300224
+      PC Computer - MapleStory - Jr Balrog 1_113: 21300226
+      PC Computer - MapleStory - Jr Balrog 1_114: 21300228
+      PC Computer - MapleStory - Jr Balrog 1_115: 21300230
+      PC Computer - MapleStory - Jr Balrog 1_116: 21300232
+      PC Computer - MapleStory - Jr Balrog 1_117: 21300234
+      PC Computer - MapleStory - Jr Balrog 1_118: 21300236
+      PC Computer - MapleStory - Jr Balrog 1_119: 21300238
+      PC Computer - MapleStory - Jr Balrog 1_12: 21300024
+      PC Computer - MapleStory - Jr Balrog 1_120: 21300240
+      PC Computer - MapleStory - Jr Balrog 1_121: 21300242
+      PC Computer - MapleStory - Jr Balrog 1_122: 21300244
+      PC Computer - MapleStory - Jr Balrog 1_123: 21300246
+      PC Computer - MapleStory - Jr Balrog 1_124: 21300248
+      PC Computer - MapleStory - Jr Balrog 1_125: 21300250
+      PC Computer - MapleStory - Jr Balrog 1_126: 21300252
+      PC Computer - MapleStory - Jr Balrog 1_127: 21300254
+      PC Computer - MapleStory - Jr Balrog 1_128: 21300256
+      PC Computer - MapleStory - Jr Balrog 1_129: 21300258
+      PC Computer - MapleStory - Jr Balrog 1_13: 21300026
+      PC Computer - MapleStory - Jr Balrog 1_130: 21300260
+      PC Computer - MapleStory - Jr Balrog 1_131: 21300262
+      PC Computer - MapleStory - Jr Balrog 1_132: 21300264
+      PC Computer - MapleStory - Jr Balrog 1_133: 21300266
+      PC Computer - MapleStory - Jr Balrog 1_134: 21300268
+      PC Computer - MapleStory - Jr Balrog 1_135: 21300270
+      PC Computer - MapleStory - Jr Balrog 1_136: 21300272
+      PC Computer - MapleStory - Jr Balrog 1_137: 21300274
+      PC Computer - MapleStory - Jr Balrog 1_138: 21300276
+      PC Computer - MapleStory - Jr Balrog 1_139: 21300278
+      PC Computer - MapleStory - Jr Balrog 1_14: 21300028
+      PC Computer - MapleStory - Jr Balrog 1_140: 21300280
+      PC Computer - MapleStory - Jr Balrog 1_141: 21300282
+      PC Computer - MapleStory - Jr Balrog 1_142: 21300284
+      PC Computer - MapleStory - Jr Balrog 1_143: 21300286
+      PC Computer - MapleStory - Jr Balrog 1_144: 21300288
+      PC Computer - MapleStory - Jr Balrog 1_145: 21300290
+      PC Computer - MapleStory - Jr Balrog 1_146: 21300292
+      PC Computer - MapleStory - Jr Balrog 1_147: 21300294
+      PC Computer - MapleStory - Jr Balrog 1_148: 21300296
+      PC Computer - MapleStory - Jr Balrog 1_149: 21300298
+      PC Computer - MapleStory - Jr Balrog 1_15: 21300030
+      PC Computer - MapleStory - Jr Balrog 1_150: 21300300
+      PC Computer - MapleStory - Jr Balrog 1_151: 21300302
+      PC Computer - MapleStory - Jr Balrog 1_152: 21300304
+      PC Computer - MapleStory - Jr Balrog 1_153: 21300306
+      PC Computer - MapleStory - Jr Balrog 1_154: 21300308
+      PC Computer - MapleStory - Jr Balrog 1_155: 21300310
+      PC Computer - MapleStory - Jr Balrog 1_156: 21300312
+      PC Computer - MapleStory - Jr Balrog 1_16: 21300032
+      PC Computer - MapleStory - Jr Balrog 1_17: 21300034
+      PC Computer - MapleStory - Jr Balrog 1_18: 21300036
+      PC Computer - MapleStory - Jr Balrog 1_19: 21300038
+      PC Computer - MapleStory - Jr Balrog 1_2: 21300004
+      PC Computer - MapleStory - Jr Balrog 1_20: 21300040
+      PC Computer - MapleStory - Jr Balrog 1_21: 21300042
+      PC Computer - MapleStory - Jr Balrog 1_22: 21300044
+      PC Computer - MapleStory - Jr Balrog 1_23: 21300046
+      PC Computer - MapleStory - Jr Balrog 1_24: 21300048
+      PC Computer - MapleStory - Jr Balrog 1_25: 21300050
+      PC Computer - MapleStory - Jr Balrog 1_26: 21300052
+      PC Computer - MapleStory - Jr Balrog 1_27: 21300054
+      PC Computer - MapleStory - Jr Balrog 1_28: 21300056
+      PC Computer - MapleStory - Jr Balrog 1_29: 21300058
+      PC Computer - MapleStory - Jr Balrog 1_3: 21300006
+      PC Computer - MapleStory - Jr Balrog 1_30: 21300060
+      PC Computer - MapleStory - Jr Balrog 1_31: 21300062
+      PC Computer - MapleStory - Jr Balrog 1_32: 21300064
+      PC Computer - MapleStory - Jr Balrog 1_33: 21300066
+      PC Computer - MapleStory - Jr Balrog 1_34: 21300068
+      PC Computer - MapleStory - Jr Balrog 1_35: 21300070
+      PC Computer - MapleStory - Jr Balrog 1_36: 21300072
+      PC Computer - MapleStory - Jr Balrog 1_37: 21300074
+      PC Computer - MapleStory - Jr Balrog 1_38: 21300076
+      PC Computer - MapleStory - Jr Balrog 1_39: 21300078
+      PC Computer - MapleStory - Jr Balrog 1_4: 21300008
+      PC Computer - MapleStory - Jr Balrog 1_40: 21300080
+      PC Computer - MapleStory - Jr Balrog 1_41: 21300082
+      PC Computer - MapleStory - Jr Balrog 1_42: 21300084
+      PC Computer - MapleStory - Jr Balrog 1_43: 21300086
+      PC Computer - MapleStory - Jr Balrog 1_44: 21300088
+      PC Computer - MapleStory - Jr Balrog 1_45: 21300090
+      PC Computer - MapleStory - Jr Balrog 1_46: 21300092
+      PC Computer - MapleStory - Jr Balrog 1_47: 21300094
+      PC Computer - MapleStory - Jr Balrog 1_48: 21300096
+      PC Computer - MapleStory - Jr Balrog 1_49: 21300098
+      PC Computer - MapleStory - Jr Balrog 1_5: 21300010
+      PC Computer - MapleStory - Jr Balrog 1_50: 21300100
+      PC Computer - MapleStory - Jr Balrog 1_51: 21300102
+      PC Computer - MapleStory - Jr Balrog 1_52: 21300104
+      PC Computer - MapleStory - Jr Balrog 1_53: 21300106
+      PC Computer - MapleStory - Jr Balrog 1_54: 21300108
+      PC Computer - MapleStory - Jr Balrog 1_55: 21300110
+      PC Computer - MapleStory - Jr Balrog 1_56: 21300112
+      PC Computer - MapleStory - Jr Balrog 1_57: 21300114
+      PC Computer - MapleStory - Jr Balrog 1_58: 21300116
+      PC Computer - MapleStory - Jr Balrog 1_59: 21300118
+      PC Computer - MapleStory - Jr Balrog 1_6: 21300012
+      PC Computer - MapleStory - Jr Balrog 1_60: 21300120
+      PC Computer - MapleStory - Jr Balrog 1_61: 21300122
+      PC Computer - MapleStory - Jr Balrog 1_62: 21300124
+      PC Computer - MapleStory - Jr Balrog 1_63: 21300126
+      PC Computer - MapleStory - Jr Balrog 1_64: 21300128
+      PC Computer - MapleStory - Jr Balrog 1_65: 21300130
+      PC Computer - MapleStory - Jr Balrog 1_66: 21300132
+      PC Computer - MapleStory - Jr Balrog 1_67: 21300134
+      PC Computer - MapleStory - Jr Balrog 1_68: 21300136
+      PC Computer - MapleStory - Jr Balrog 1_69: 21300138
+      PC Computer - MapleStory - Jr Balrog 1_7: 21300014
+      PC Computer - MapleStory - Jr Balrog 1_70: 21300140
+      PC Computer - MapleStory - Jr Balrog 1_71: 21300142
+      PC Computer - MapleStory - Jr Balrog 1_72: 21300144
+      PC Computer - MapleStory - Jr Balrog 1_73: 21300146
+      PC Computer - MapleStory - Jr Balrog 1_74: 21300148
+      PC Computer - MapleStory - Jr Balrog 1_75: 21300150
+      PC Computer - MapleStory - Jr Balrog 1_76: 21300152
+      PC Computer - MapleStory - Jr Balrog 1_77: 21300154
+      PC Computer - MapleStory - Jr Balrog 1_78: 21300156
+      PC Computer - MapleStory - Jr Balrog 1_79: 21300158
+      PC Computer - MapleStory - Jr Balrog 1_8: 21300016
+      PC Computer - MapleStory - Jr Balrog 1_80: 21300160
+      PC Computer - MapleStory - Jr Balrog 1_81: 21300162
+      PC Computer - MapleStory - Jr Balrog 1_82: 21300164
+      PC Computer - MapleStory - Jr Balrog 1_83: 21300166
+      PC Computer - MapleStory - Jr Balrog 1_84: 21300168
+      PC Computer - MapleStory - Jr Balrog 1_85: 21300170
+      PC Computer - MapleStory - Jr Balrog 1_86: 21300172
+      PC Computer - MapleStory - Jr Balrog 1_87: 21300174
+      PC Computer - MapleStory - Jr Balrog 1_88: 21300176
+      PC Computer - MapleStory - Jr Balrog 1_89: 21300178
+      PC Computer - MapleStory - Jr Balrog 1_9: 21300018
+      PC Computer - MapleStory - Jr Balrog 1_90: 21300180
+      PC Computer - MapleStory - Jr Balrog 1_91: 21300182
+      PC Computer - MapleStory - Jr Balrog 1_92: 21300184
+      PC Computer - MapleStory - Jr Balrog 1_93: 21300186
+      PC Computer - MapleStory - Jr Balrog 1_94: 21300188
+      PC Computer - MapleStory - Jr Balrog 1_95: 21300190
+      PC Computer - MapleStory - Jr Balrog 1_96: 21300192
+      PC Computer - MapleStory - Jr Balrog 1_97: 21300194
+      PC Computer - MapleStory - Jr Balrog 1_98: 21300196
+      PC Computer - MapleStory - Jr Balrog 1_99: 21300198
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
