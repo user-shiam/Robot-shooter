@@ -1,5 +1,17 @@
 # Robot Shooter
 
+**[Play Robot Shooter in your browser](https://user-shiam.github.io/Robot-shooter/)**
+
+## My first game — 2017
+
+In 2017, during my bachelor’s studies, I built Robot Shooter using Unity 5. It was the first game I ever developed.
+
+Years later, I’m revisiting that first game and bringing it to the browser with endless levels, boss encounters and refined animations, while preserving its original artwork and characters.
+
+The browser version and its source are on the [webgl branch](https://github.com/user-shiam/Robot-shooter/tree/webgl).
+
+## Original project
+
 A 2D action-platformer game built with Unity where you control a robot fighting through a hostile alien jungle to reach your stranded transporter. Battle deadly enemies, collect health pickups, and overcome obstacles in this intense survival shooter.
 
 ## Features
@@ -15,7 +27,7 @@ A 2D action-platformer game built with Unity where you control a robot fighting 
 
 ## Stack
 
-- **Language**: C# with ASP.NET (87.4%), C# (12.6%)
+- **Language**: C#
 - **Engine**: Unity 2D
 - **Runtime**: .NET Framework (Unity)
 - **Notable Components**:
@@ -121,14 +133,10 @@ cd Robot-shooter
 - Health slider UI for player feedback
 - Death/victory animation triggers
 
-## Try Asking
-
-- "How does the player fire and control bullet direction?"
-- "What's the structure of the enemy AI detection system?"
-- "How are health pickups implemented and triggered?"
 
 ---
 
-**Last Updated**: August 2023  
+**Last Updated**: 6 December 2026  
 **Author**: user-shiam  
 **License**: See repository for details
+
